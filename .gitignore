@@ -1,0 +1,6 @@
+# local ignores - iron-bench
+target/
+.DS_Store
+*.swp
+.env.*.local
+tmp/
